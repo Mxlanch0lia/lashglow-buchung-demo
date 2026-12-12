@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lash &amp; Glow – Termin online buchen</title>
+  <meta name="description" content="Buchungs-Demo für Lash &amp; Glow: Leistungen, Stylistinnen und freie Zeiten direkt auf der Studio-Website. Fiktives Studio, alles bleibt im Browser.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Zum Inhalt springen</a>
+
+  <!-- Demo-Hinweis -->
+  <div class="demo-banner" role="note">
+    <div class="container demo-banner-inner">
+      <span class="demo-banner-dot" aria-hidden="true"></span>
+      <span data-i18n="banner">Demo – fiktives Studio. Buchungen werden nur in diesem Browser gespeichert, es wird nichts gesendet.</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#main">
+        <span class="brand-mark" aria-hidden="true">L&amp;G</span>
+        <span class="brand-name">Lash &amp; Glow<span data-i18n="brand_sub">Studio Hamburg</span></span>
+      </a>
+
+      <nav class="view-switch" aria-label="Ansicht wechseln" data-i18n-attr="aria-label:views_label">
+        <button type="button" class="view-tab is-active" data-view="book" data-i18n="view_book">Termin buchen</button>
+        <button type="button" class="view-tab" data-view="mine" data-i18n="view_mine">Mein Termin</button>
+        <button type="button" class="view-tab" data-view="studio" data-i18n="view_studio">Studio-Ansicht</button>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Sprache" data-i18n-attr="aria-label:lang_label">
+        <button type="button" class="lang-btn is-active" data-lang="de" aria-pressed="true" lang="de">DE</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false" lang="ru">RU</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ Ansicht 1: Termin buchen ============ -->
+    <section class="view is-active" id="view-book" aria-labelledby="book-title">
+      <div class="container page-intro">
+        <span class="eyebrow" data-i18n="intro_eyebrow">Online-Termine</span>
+        <h1 id="book-title" data-i18n="intro_title">Buchen Sie Ihren Termin direkt bei uns.</h1>
+        <p class="lead" data-i18n="intro_lead">Leistung, Stylistin und Wunschtermin in fünf Schritten – direkt auf der Website des Studios, ohne Portal.</p>
+      </div>
+
+      <div class="container book-layout">
+        <div class="book-main">
+          <ol class="stepper" aria-label="Buchungs-Schritte" data-i18n-attr="aria-label:stepper_label">
+            <li><button type="button" data-goto="1" aria-current="step"><span class="step-num" aria-hidden="true">1</span><span class="step-label" data-i18n="step1">Leistung</span></button></li>
+            <li><button type="button" data-goto="2"><span class="step-num" aria-hidden="true">2</span><span class="step-label" data-i18n="step2">Mitarbeiterin</span></button></li>
+            <li><button type="button" data-goto="3"><span class="step-num" aria-hidden="true">3</span><span class="step-label" data-i18n="step3">Tag und Uhrzeit</span></button></li>
+            <li><button type="button" data-goto="4"><span class="step-num" aria-hidden="true">4</span><span class="step-label" data-i18n="step4">Ihre Daten</span></button></li>
+            <li><button type="button" data-goto="5"><span class="step-num" aria-hidden="true">5</span><span class="step-label" data-i18n="step5">Bestätigung</span></button></li>
+          </ol>
+          <p class="visually-hidden" id="step-announce" role="status"></p>
+
+          <!-- Schritt 1 -->
+          <div class="step-pane" id="step-1">
+            <h2 class="step-head" tabindex="-1" data-i18n="s1_head">Welche Leistung darf es sein?</h2>
+            <p class="step-hint" data-i18n="s1_hint">Dauer und Preis inklusive – gezahlt wird vor Ort.</p>
+            <div class="service-list" id="service-list">
+              <button type="button" class="service-card" data-service="classic">
+                <span class="service-check" aria-hidden="true"></span>
+                <span class="service-name">Wimpernverlängerung Classic (Neuset)</span>
+                <span class="service-meta"><span class="service-duration">90 Min.</span><span class="service-price">79 €<small>pro Termin</small></span></span>
+              </button>
+              <button type="button" class="service-card" data-service="volumen">
+                <span class="service-check" aria-hidden="true"></span>
+                <span class="service-name">Wimpernverlängerung Volumen (Neuset)</span>
+                <span class="service-meta"><span class="service-duration">120 Min.</span><span class="service-price">99 €<small>pro Termin</small></span></span>
+              </button>
+              <button type="button" class="service-card" data-service="auffuellen">
+                <span class="service-check" aria-hidden="true"></span>
+                <span class="service-name">Auffüllen bis 3 Wochen</span>
+                <span class="service-meta"><span class="service-duration">60 Min.</span><span class="service-price">49 €<small>pro Termin</small></span></span>
+              </button>
+              <button type="button" class="service-card" data-service="lashlift">
+                <span class="service-check" aria-hidden="true"></span>
+                <span class="service-name">Lash Lifting inkl. Färben</span>
+                <span class="service-meta"><span class="service-duration">60 Min.</span><span class="service-price">59 €<small>pro Termin</small></span></span>
+              </button>
+              <button type="button" class="service-card" data-service="browlift">
+                <span class="service-check" aria-hidden="true"></span>
+                <span class="service-name">Brow Lifting inkl. Färben &amp; Zupfen</span>
+                <span class="service-meta"><span class="service-duration">45 Min.</span><span class="service-price">45 €<small>pro Termin</small></span></span>
+              </button>
+              <button type="button" class="service-card" data-service="manikure">
+                <span class="service-check" aria-hidden="true"></span>
+                <span class="service-name">Maniküre mit Shellac</span>
+                <span class="service-meta"><span class="service-duration">60 Min.</span><span class="service-price">39 €<small>pro Termin</small></span></span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Schritt 2 -->
+          <div class="step-pane" id="step-2" hidden>
+            <h2 class="step-head" tabindex="-1" data-i18n="s2_head">Mit wem?</h2>
+            <p class="step-hint" data-i18n="s2_hint">Alle Stylistinnen, die diese Leistung anbieten.</p>
+            <div class="staff-list" id="staff-list"></div>
+          </div>
+
+          <!-- Schritt 3 -->
+          <div class="step-pane" id="step-3" hidden>
+            <h2 class="step-head" tabindex="-1" data-i18n="s3_head">Tag und Uhrzeit</h2>
+            <p class="step-hint" id="s3-hint" data-i18n="s3_hint">Ausgegraute Tage sind geschlossen oder ausgebucht.</p>
+            <div class="notice notice-move" id="reschedule-banner" hidden>
+              <strong id="reschedule-title"></strong>
+              <p id="reschedule-text"></p>
+              <button type="button" class="btn btn-outline btn-sm" id="reschedule-cancel"></button>
+            </div>
+            <div class="picker-grid">
+              <div class="cal-card">
+                <div class="cal-nav">
+                  <button type="button" class="btn btn-outline btn-icon" id="cal-prev" aria-label="Vorheriger Monat" data-i18n-attr="aria-label:cal_prev">‹</button>
+                  <strong id="cal-month" aria-live="polite"></strong>
+                  <button type="button" class="btn btn-outline btn-icon" id="cal-next" aria-label="Nächster Monat" data-i18n-attr="aria-label:cal_next">›</button>
+                </div>
+                <table class="calendar" id="calendar">
+                  <caption class="visually-hidden" id="cal-caption"></caption>
+                  <thead><tr id="cal-weekdays"></tr></thead>
+                  <tbody id="cal-body"></tbody>
+                </table>
+              </div>
+              <div class="times-card" id="times-card" hidden>
+                <h3 id="times-title"></h3>
+                <p class="hint" id="times-lead-hint" hidden></p>
+                <div id="times-groups"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Schritt 4 -->
+          <div class="step-pane" id="step-4" hidden>
+            <h2 class="step-head" tabindex="-1" data-i18n="s4_head">Ihre Daten</h2>
+            <p class="step-hint" data-i18n="s4_hint">Pflichtfelder sind markiert. Wir fragen nichts zu Gesundheit.</p>
+            <form id="customer-form" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="in-first"><span data-i18n="f_first">Vorname</span> <span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" id="in-first" name="first" autocomplete="given-name">
+                  <p class="field-error" id="err-first" hidden></p>
+                </div>
+                <div class="field">
+                  <label for="in-last"><span data-i18n="f_last">Nachname</span> <span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" id="in-last" name="last" autocomplete="family-name">
+                  <p class="field-error" id="err-last" hidden></p>
+                </div>
+              </div>
+              <div class="field">
+                <label for="in-email"><span data-i18n="f_email">E-Mail</span> <span class="req" aria-hidden="true">*</span></label>
+                <input type="email" id="in-email" name="email" autocomplete="email" inputmode="email">
+                <p class="field-error" id="err-email" hidden></p>
+              </div>
+              <div class="field">
+                <label for="in-phone"><span data-i18n="f_phone">Telefon</span> <span class="opt">(<span data-i18n="f_optional">optional</span>)</span></label>
+                <input type="tel" id="in-phone" name="phone" autocomplete="tel" inputmode="tel">
+              </div>
+              <div class="field">
+                <label for="in-note"><span data-i18n="f_note">Nachricht</span> <span class="opt">(<span data-i18n="f_optional">optional</span>)</span></label>
+                <textarea id="in-note" name="note" rows="3"></textarea>
+                <p class="hint" data-i18n="f_note_hint">z. B. Anreise mit dem Kinderwagen – alles optional.</p>
+              </div>
+              <div class="field field-consent">
+                <input type="checkbox" id="in-consent" name="consent">
+                <label for="in-consent"><span data-i18n="f_consent">Ich bin mit der Verarbeitung meiner Daten zur Terminbuchung einverstanden.</span></label>
+                <p class="field-error" id="err-consent" hidden></p>
+              </div>
+            </form>
+          </div>
+
+          <!-- Schritt 5 -->
+          <div class="step-pane" id="step-5" hidden>
+            <h2 class="step-head" tabindex="-1" id="s5-head"></h2>
+            <div id="confirm-content"></div>
+          </div>
+        </div>
+
+        <aside class="summary-panel" id="summary-panel" aria-label="Ihre Auswahl" data-i18n-attr="aria-label:sum_head">
+          <h3 data-i18n="sum_head">Ihre Auswahl</h3>
+          <dl class="summary-list" id="summary-list"></dl>
+          <div class="panel-actions">
+            <button type="button" class="btn btn-outline btn-back" id="btn-back">‹ <span data-i18n="btn_back">Zurück</span></button>
+            <button type="button" class="btn btn-primary btn-block" id="btn-next"></button>
+          </div>
+          <p class="hint" id="next-hint"></p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ Ansicht 2: Mein Termin ============ -->
+    <section class="view" id="view-mine" aria-labelledby="mine-title" hidden>
+      <div class="container page-intro">
+        <span class="eyebrow" data-i18n="mine_eyebrow">Buchungen in diesem Browser</span>
+        <h1 id="mine-title" data-i18n="mine_head">Mein Termin</h1>
+        <p class="lead" data-i18n="mine_lead">Hier verwalten Sie die Termine, die Sie in dieser Demo gebucht haben.</p>
+      </div>
+      <div class="container" id="mine-list"></div>
+    </section>
+
+    <!-- ============ Ansicht 3: Studio-Ansicht ============ -->
+    <section class="view" id="view-studio" aria-labelledby="studio-title" hidden>
+      <div class="container page-intro">
+        <span class="eyebrow" data-i18n="studio_eyebrow">Inhaber-Ansicht</span>
+        <h1 id="studio-title" data-i18n="studio_head">Studio-Ansicht</h1>
+        <p class="lead" data-i18n="studio_intro">So sieht das Studio seine Termine. Im echten System ist diese Ansicht durch eine Anmeldung geschützt.</p>
+      </div>
+      <div class="container studio-wrap">
+        <div class="studio-toolbar">
+          <div class="day-nav">
+            <button type="button" class="btn btn-outline btn-icon" id="studio-prev" aria-label="Vorheriger Tag" data-i18n-attr="aria-label:studio_prev">‹</button>
+            <button type="button" class="btn btn-outline" id="studio-today" data-i18n="studio_today">Heute</button>
+            <button type="button" class="btn btn-outline btn-icon" id="studio-next" aria-label="Nächster Tag" data-i18n-attr="aria-label:studio_next">›</button>
+            <strong id="studio-date"></strong>
+          </div>
+          <div class="studio-counts" id="studio-counts"></div>
+        </div>
+        <div id="studio-grid-wrap"></div>
+        <p class="legend">
+          <span class="legend-item"><span class="legend-swatch legend-swatch--demo" aria-hidden="true"></span><span data-i18n="studio_legend_demo">Demo-Belegung</span></span>
+          <span class="legend-item"><span class="legend-swatch legend-swatch--local" aria-hidden="true"></span><span data-i18n="studio_legend_local">Buchung aus dieser Demo</span></span>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobile Kompakt-Leiste (auf Body-Ebene, damit position:fixed nicht
+       durch Transform-Animationen der Ansichten gestört wird) -->
+  <div class="summary-bar" id="summary-bar" hidden>
+    <div class="bar-info" id="bar-info"></div>
+    <div class="bar-actions">
+      <button type="button" class="btn btn-outline btn-icon" id="bar-back" aria-label="Zurück" data-i18n-attr="aria-label:btn_back">‹</button>
+      <button type="button" class="btn btn-primary" id="bar-next"></button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#main">
+            <span class="brand-mark" aria-hidden="true">L&amp;G</span>
+            <span class="brand-name">Lash &amp; Glow<span data-i18n="brand_sub">Studio Hamburg</span></span>
+          </a>
+          <p data-i18n="foot_note">Buchungen werden nur in diesem Browser gespeichert – es wird nichts gesendet.</p>
+        </div>
+        <div class="footer-col">
+          <h3 data-i18n="f_contact">Kontakt</h3>
+          <address>
+            Lash &amp; Glow<br>
+            Osterstraße 00<br>
+            20259 Hamburg<br>
+            <a href="tel:+4940000000">+49 40 000000</a>
+          </address>
+        </div>
+        <div class="footer-col">
+          <h3 data-i18n="f_hours">Öffnungszeiten</h3>
+          <ul>
+            <li data-i18n="h_tf">Di – Fr: 10:00 – 19:00 Uhr</li>
+            <li data-i18n="h_sa">Sa: 10:00 – 16:00 Uhr</li>
+            <li data-i18n="h_sm">So – Mo: geschlossen</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="f_copy">© 2026 Lash &amp; Glow · Osterstraße 00 · 20259 Hamburg</span>
+        <span class="footer-actions">
+          <span class="demo-badge" data-i18n="f_demo">Demo-Projekt · fiktives Studio</span>
+          <button type="button" class="btn btn-outline btn-reset" id="btn-reset" data-i18n="reset_label">Demo zurücksetzen</button>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- In-Page-Dialog (statt alert/confirm/prompt) -->
+  <div class="dialog-backdrop" id="dialog-backdrop" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title">
+      <h3 id="dialog-title"></h3>
+      <p id="dialog-text"></p>
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-outline" id="dialog-cancel"></button>
+        <button type="button" class="btn btn-primary" id="dialog-ok"></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="i18n.js"></script>
+  <script src="slots.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
